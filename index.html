@@ -1,82 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name | Backend Engineer</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tahir Mirza | Backend Engineer</title>
+  <meta name="description" content="Tahir Mirza - Backend Engineer specializing in distributed systems, payments, and high-scale APIs." />
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      line-height: 1.6;
-      background: #0f172a;
-      color: #e2e8f0;
-    }
-    header {
-      background: #020617;
-      padding: 20px;
-      text-align: center;
-    }
-    section {
-      padding: 20px;
-      max-width: 900px;
-      margin: auto;
-    }
-    h1, h2 {
-      color: #38bdf8;
-    }
-    .card {
-      background: #020617;
-      padding: 15px;
-      margin: 10px 0;
-      border-radius: 10px;
-    }
-    a {
-      color: #38bdf8;
-      text-decoration: none;
-    }
+    :root{--bg:#0b1220;--card:#0f172a;--text:#e5e7eb;--muted:#9ca3af;--accent:#38bdf8;}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#020617, #0b1220);color:var(--text)}
+    a{color:var(--accent);text-decoration:none}
+    header{padding:40px 20px;border-bottom:1px solid #111827;background:#020617}
+    .container{max-width:1000px;margin:0 auto;padding:20px}
+    .hero{display:flex;flex-direction:column;gap:10px}
+    .name{font-size:36px;font-weight:700}
+    .tag{color:var(--accent);font-weight:600}
+    .meta{color:var(--muted)}
+    section{margin-top:28px}
+    h2{color:var(--accent);margin:0 0 10px 0}
+    .grid{display:grid;grid-template-columns:1fr;gap:12px}
+    .card{background:var(--card);padding:16px;border-radius:14px;border:1px solid #111827}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#020617;border:1px solid #111827;margin:4px 6px 0 0;color:#cbd5f5;font-size:12px}
+    .row{display:flex;flex-wrap:wrap;gap:10px}
+    .exp-title{font-weight:600}
+    .exp-meta{color:var(--muted);font-size:14px}
+    footer{margin-top:40px;padding:20px;border-top:1px solid #111827;color:var(--muted);text-align:center}
+    @media (min-width:768px){.grid{grid-template-columns:1fr 1fr}}
   </style>
 </head>
 <body>
+  <header>
+    <div class="container hero">
+      <div class="name">Tahir Mirza</div>
+      <div class="tag">Backend Engineer • Distributed Systems • Payments</div>
+      <div class="meta">Mumbai, India • <a href="mailto:mirzatahirinterview@gmail.com">mirzatahirinterview@gmail.com</a> • +91-9920512321</div>
+      <div class="meta"><a href="https://www.linkedin.com/in/tahir-mirza-68474165/" target="_blank">LinkedIn</a></div>
+    </div>
+  </header>
 
-<header>
-  <h1>Your Name</h1>
-  <p>Backend Engineer | Distributed Systems | API Design</p>
-</header>
+  <main class="container">
 
-<section>
-  <h2>About Me</h2>
-  <p>
-    Backend engineer with 10+ years of experience building scalable APIs and distributed systems. 
-    Experienced in Java, Spring Boot, microservices, and cloud technologies.
-  </p>
-</section>
+    <section>
+      <h2>About</h2>
+      <div class="card">
+        Backend Engineer with 11+ years of experience designing and operating high-scale, low-latency systems across AdTech, Payments, and Subscription platforms. Strong focus on distributed systems, event-driven architectures, and API design. Proven track record of building systems handling millions of users, improving latency, reliability, and throughput.
+      </div>
+    </section>
 
-<section>
-  <h2>Projects</h2>
-  <div class="card">
-    <h3>Payment System Simulation</h3>
-    <p>Designed a scalable payment system handling transaction flows, settlement, and fault tolerance.</p>
-    <a href="#">GitHub Link</a>
-  </div>
-  <div class="card">
-    <h3>Scalable API System</h3>
-    <p>Built a high-throughput API system with caching, rate limiting, and resilience.</p>
-    <a href="#">GitHub Link</a>
-  </div>
-</section>
+    <section>
+      <h2>Core Skills</h2>
+      <div class="card">
+        <div class="row">
+          <span class="pill">Java (8–21)</span>
+          <span class="pill">Spring Boot</span>
+          <span class="pill">Microservices</span>
+          <span class="pill">REST APIs</span>
+          <span class="pill">Distributed Systems</span>
+          <span class="pill">Event-driven Architecture</span>
+          <span class="pill">Redis (Caching)</span>
+          <span class="pill">Kafka</span>
+          <span class="pill">AWS (S3, EKS, DynamoDB, SQS, SNS, SES, Redshift)</span>
+          <span class="pill">Docker</span>
+          <span class="pill">Kubernetes</span>
+          <span class="pill">Oracle</span>
+          <span class="pill">PostgreSQL</span>
+          <span class="pill">MongoDB</span>
+          <span class="pill">DynamoDB</span>
+          <span class="pill">New Relic</span>
+          <span class="pill">Kibana</span>
+          <span class="pill">CI/CD</span>
+          <span class="pill">TDD</span>
+          <span class="pill">System Design</span>
+        </div>
+      </div>
+    </section>
 
-<section>
-  <h2>Skills</h2>
-  <p>Java, Spring Boot, Microservices, Redis, AWS, Docker, Kubernetes</p>
-</section>
+    <section>
+      <h2>Experience</h2>
+      <div class="grid">
 
-<section>
-  <h2>Contact</h2>
-  <p>Email: your@email.com</p>
-  <p>LinkedIn: <a href="#">Your Profile</a></p>
-</section>
+        <div class="card">
+          <div class="exp-title">Lead Consultant – Thoughtworks</div>
+          <div class="exp-meta">Oct 2024 – Present</div>
+          <ul>
+            <li>Designed microservices for membership lifecycle, payments, and recurring billing using Spring Boot, DynamoDB, SNS/SQS.</li>
+            <li>Built scalable billing and vendor integration flows with async messaging, idempotency, and failure recovery.</li>
+            <li>Worked on BFF layer using Golang for API aggregation and orchestration.</li>
+            <li>Modernized legacy services into AWS-native microservices improving reliability and scalability.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="exp-title">Senior Backend Developer – MX Player</div>
+          <div class="exp-meta">Mar 2021 – Sep 2024</div>
+          <ul>
+            <li>Built AdTech services handling ~800K requests/min with ~5ms latency.</li>
+            <li>Improved frequency capping accuracy from 67% → 99% using Redis-based design.</li>
+            <li>Designed segmentation pipeline processing 30M+ daily updates.</li>
+            <li>Led performance tuning and production stability for high-throughput systems.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="exp-title">Associate – J.P. Morgan Chase</div>
+          <div class="exp-meta">Nov 2019 – Mar 2021</div>
+          <ul>
+            <li>Modernized payments reporting systems with microservices.</li>
+            <li>Automated financial workflows improving scalability and audit visibility.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="exp-title">Engineer – Persistent Systems & John Deere</div>
+          <div class="exp-meta">2014 – 2019</div>
+          <ul>
+            <li>Built REST APIs and integrations (ServiceNow, Salesforce, Zendesk).</li>
+            <li>Migrated legacy apps to cloud-ready microservices.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section>
+      <h2>Highlights</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>High Throughput Systems</strong>
+          <p>Designed services handling hundreds of thousands of requests per minute with low latency.</p>
+        </div>
+        <div class="card">
+          <strong>Distributed Systems Expertise</strong>
+          <p>Hands-on with event-driven systems, messaging, caching, and scaling strategies.</p>
+        </div>
+        <div class="card">
+          <strong>Payments & Billing</strong>
+          <p>Experience building resilient payment flows, billing systems, and vendor integrations.</p>
+        </div>
+        <div class="card">
+          <strong>Cloud-Native Architecture</strong>
+          <p>Designed AWS-based systems using EKS, DynamoDB, SQS/SNS for scalable infrastructure.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education & Awards</h2>
+      <div class="card">
+        <p><strong>B.E. Computer Engineering</strong> – University of Mumbai (2014)</p>
+        <p>• Value Award – MX Player</p>
+        <p>• Going Above and Beyond – JP Morgan</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Tahir Mirza • Backend Engineer Portfolio
+  </footer>
 
 </body>
 </html>
